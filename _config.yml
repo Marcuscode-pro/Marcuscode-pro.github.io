@@ -1,0 +1,19 @@
+# Configuración de GitHub Pages (Jekyll), basada en el patrón de EbookFoundation/free-programming-books
+title: Portafolio Académico
+description: Proyectos académicos organizados por periodo y materia
+remote_theme: pages-themes/minimal@v0.2.0
+markdown: kramdown
+lang: es
+
+plugins:
+  - jekyll-remote-theme
+  - jemoji
+  - jekyll-relative-links
+
+# Convierte los enlaces a README.md de cada carpeta en páginas web
+relative_links:
+  enabled: true
+  collections: true
+
+exclude:
+  - PLANTILLA-README-PROYECTO.md
