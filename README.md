@@ -23,10 +23,10 @@ Estudiante universitario. Este portafolio reúne mis proyectos académicos organ
 
 | Materia | Proyectos | Enlace |
 |---|---|---|
-| Lenguajes de Programación | 8 | [Ver materia](2026-2%20-%20Lenguajes%20de%20Programación/README.md) |
-| Organización y Arquitectura de Datos | 1 | [Ver materia](2026-2%20-%20Organización%20y%20Arquitectura%20de%20Datos/README.md) |
-| Bases de Datos | En preparación | [Ver materia](2026-2%20-%20Bases%20de%20Datos/README.md) |
-| Estructura de Datos | En preparación | [Ver materia](2026-2%20-%20Estructura%20de%20Datos/README.md) |
+| Lenguajes de Programación | 8 | [Ver materia](2026-2%20-%20Lenguajes%20de%20Programación/) |
+| Organización y Arquitectura de Datos | 1 | [Ver materia](2026-2%20-%20Organización%20y%20Arquitectura%20de%20Datos/) |
+| Bases de Datos | En preparación | [Ver materia](2026-2%20-%20Bases%20de%20Datos/) |
+| Estructura de Datos | En preparación | [Ver materia](2026-2%20-%20Estructura%20de%20Datos/) |
 
 <!-- Nuevos periodos: ### 2027-1, ### 2027-2, ... -->
 
@@ -36,11 +36,11 @@ Estudiante universitario. Este portafolio reúne mis proyectos académicos organ
 |---|---|---|
 | MangleVision GYE | Aplicación web con Streamlit para visualizar manglares de Guayaquil con mapas y comparación de imágenes antes/después | [MangleVision-GYE](https://github.com/Marcuscode-pro/MangleVision-GYE) |
 
-[Ver proyectos personales](Proyectos%20Personales/README.md)
+[Ver proyectos personales](Proyectos%20Personales/)
 
 ## Tecnologías
 
-`Python` | `C++` | `C#` | `Unity` | `PHP` | `Laravel` | `Prolog` | `Kotlin/Android` | `MIPS Assembly` | `Streamlit` | `Git`
+`Python` · `C++` · `C#` · `Unity` · `PHP` · `Laravel` · `Prolog` · `Java` · `Android` · `MIPS Assembly` · `Streamlit` · `Git`
 
 ## Estadísticas
 
