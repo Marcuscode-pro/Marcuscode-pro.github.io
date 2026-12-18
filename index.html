@@ -72,7 +72,7 @@
            onerror="this.onerror=null;this.src='assets/img/perfil.svg'"
            alt="Foto de perfil de Marcos López" width="120" height="120">
       <h2 class="sidebar__name">Marcos Antonio<br>López López</h2>
-      <p class="sidebar__role">Desarrollo de software · Datos · Nube</p>
+      <p class="sidebar__role">Ingeniería en Computación · UEES</p>
     </div>
 
     <nav class="sidebar__nav" aria-label="Navegación principal">
@@ -91,7 +91,7 @@
     <div class="sidebar__footer">
       <div class="social">
         <a href="https://github.com/Marcuscode-pro" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
-        <!-- TODO: agregar LinkedIn y correo cuando estén definidos -->
+        <a href="mailto:marcosantoniolopez2007@gmail.com" aria-label="Correo electrónico"><svg><use href="#i-mail"/></svg></a>
       </div>
       <button class="theme-toggle" type="button" aria-label="Cambiar tema claro/oscuro">
         <svg class="icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
@@ -108,13 +108,13 @@
     <!-- ===== 1. INICIO ===== -->
     <section id="inicio" class="hero section" aria-labelledby="hero-title">
       <div class="container">
-        <p class="eyebrow">Estudiante de Ingeniería · Desarrollador de software</p>
+        <p class="eyebrow">Ingeniería en Computación · UEES</p>
         <h1 id="hero-title" class="hero__title">Marcos Antonio <span class="accent">López López</span></h1>
         <p class="hero__value">Construyo software que convierte datos en decisiones: de dashboards ambientales a videojuegos y sistemas de bajo nivel.</p>
         <p class="hero__sub">10 proyectos publicados en GitHub y formación en AWS Academy en Cloud Architecting y Data Engineering.</p>
         <div class="btn-row">
           <a class="btn btn--primary" href="#proyectos">Ver proyectos <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn--ghost" href="#curriculum"><svg aria-hidden="true"><use href="#i-file"/></svg>Ver CV</a>
+          <a class="btn btn--ghost" href="assets/docs/CV-Marcos-Lopez.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-file"/></svg>Ver CV</a>
           <a class="btn btn--ghost" href="https://github.com/Marcuscode-pro" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
         </div>
       </div>
@@ -128,7 +128,7 @@
           <h2 id="about-title" class="section__title">Aprender construyendo</h2>
         </header>
                 <div class="about__text">
-          <p>Soy estudiante universitario y me gusta llevar cada tema de clase a un proyecto que funcione de verdad. En el periodo 2026-2 publiqué proyectos en Python, C++, C#, Java, PHP, Prolog y ensamblador MIPS, cada uno con su repositorio, capturas y documentación.</p>
+          <p>Soy estudiante de Ingeniería en Computación en la UEES y me gusta llevar cada tema de clase a un proyecto que funcione de verdad. En el periodo 2026-2 publiqué proyectos en Python, C++, C#, Java, PHP, Prolog y ensamblador MIPS, cada uno con su repositorio, capturas y documentación.</p>
           <p>Mi proyecto personal, <strong>MangleVision GYE</strong>, usa datos y mapas interactivos para mostrar el valor de los manglares de Guayaquil frente al aumento del nivel del mar. Hoy me estoy formando en la nube con AWS Academy para llevar este tipo de soluciones a producción.</p>
         </div>
 
@@ -153,9 +153,9 @@
         <!-- Métricas actualizadas manualmente en cada entrega -->
         <dl class="metrics">
           <div class="metric"><dt>Proyectos en GitHub</dt><dd>10</dd></div>
-          <div class="metric"><dt>Tecnologías usadas</dt><dd>15+</dd></div>
-          <div class="metric"><dt>Insignias AWS</dt><dd>2</dd></div>
+                    <div class="metric"><dt>Insignias AWS</dt><dd>2</dd></div>
           <div class="metric"><dt>Horas de formación AWS</dt><dd>100</dd></div>
+          <div class="metric"><dt>Hackathones</dt><dd>1</dd></div>
         </dl>
       </div>
     </section>
@@ -222,10 +222,10 @@
         <p class="sr-only" aria-live="polite" id="filter-status"></p>
 
         <div class="grid grid--3 projects">
-          <!-- TODO: reemplazar cada vista previa por la captura docs/screenshots/main.png del repositorio del proyecto -->
+          <!-- Vistas previas tomadas de docs/screenshots/main.png de cada repositorio -->
 
           <article class="card project" data-category="datos destacado">
-            <img class="project__img" src="assets/img/proyectos/manglevision.svg" alt="Vista previa de MangleVision GYE" loading="lazy" width="800" height="450">
+            <img class="project__img" src="assets/img/proyectos/manglevision.jpg" alt="Vista previa de MangleVision GYE" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Datos</span><time>2026-2</time></div>
               <h3>MangleVision GYE</h3>
@@ -240,7 +240,7 @@
           </article>
 
           <article class="card project" data-category="juegos destacado">
-            <img class="project__img" src="assets/img/proyectos/aventura-zombi.svg" alt="Vista previa de La Aventura del Zombi" loading="lazy" width="800" height="450">
+            <img class="project__img" src="assets/img/proyectos/aventura-zombi.jpg" alt="Vista previa de La Aventura del Zombi" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Videojuegos</span><time>2026-2</time></div>
               <h3>La Aventura del Zombi</h3>
@@ -254,7 +254,7 @@
           </article>
 
           <article class="card project" data-category="sistemas destacado">
-            <img class="project__img" src="assets/img/proyectos/mips.svg" alt="Vista previa del proyecto en MIPS" loading="lazy" width="800" height="450">
+            <img class="project__img" src="assets/img/proyectos/mips.jpg" alt="Vista previa del proyecto en MIPS" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Sistemas</span><time>2026-2</time></div>
               <h3>Control de producción (MIPS)</h3>
@@ -268,7 +268,8 @@
           </article>
 
           <article class="card project" data-category="juegos">
-            <img class="project__img" src="assets/img/proyectos/proyecto-3d.svg" alt="Vista previa del juego 3D" loading="lazy" width="800" height="450">
+            <!-- La captura se sirve desde Git LFS del repositorio; si no carga se usa la imagen local -->
+            <img class="project__img" src="https://github.com/Marcuscode-pro/PROYECTO-3D/raw/HEAD/docs/screenshots/main.png" onerror="this.onerror=null;this.src='assets/img/proyectos/proyecto-3d.svg'" alt="Vista previa del juego 3D" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Videojuegos</span><time>2026-2</time></div>
               <h3>Juego 3D de conducción</h3>
@@ -282,7 +283,7 @@
           </article>
 
           <article class="card project" data-category="web">
-            <img class="project__img" src="assets/img/proyectos/laravel.svg" alt="Vista previa del proyecto Laravel" loading="lazy" width="800" height="450">
+            <img class="project__img" src="assets/img/proyectos/laravel.jpg" alt="Vista previa del proyecto Laravel" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Web</span><time>2026-2</time></div>
               <h3>Gestión de personas con Laravel</h3>
@@ -296,7 +297,7 @@
           </article>
 
           <article class="card project" data-category="web">
-            <img class="project__img" src="assets/img/proyectos/android.svg" alt="Vista previa de la app Android" loading="lazy" width="800" height="450">
+            <img class="project__img" src="assets/img/proyectos/android.jpg" alt="Vista previa de la app Android" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Móvil</span><time>2026-2</time></div>
               <h3>Registro de personas en Android</h3>
@@ -371,9 +372,22 @@
           <p class="section__kicker">05 · Logros</p>
           <h2 id="awards-title" class="section__title">Experiencia destacada</h2>
         </header>
-        <div class="grid grid--2">
+        <div class="grid grid--3">
           <article class="card project">
-            <img class="project__img" src="assets/img/proyectos/manglevision.svg" alt="" loading="lazy" width="800" height="450">
+            <img class="project__img" src="assets/img/proyectos/space-hack.svg" alt="" loading="lazy" width="800" height="450">
+            <div class="project__body">
+              <div class="project__meta"><span class="badge">Hackathon</span><time>2026</time></div>
+              <h3>Space Hack for Sustainability 2026</h3>
+              <p class="role">Temática: sostenibilidad · Rol: participante</p>
+              <p>Reconocimiento por participar en el hackathon Space Hack for Sustainability, organizado por la UEES.</p>
+              <ul class="tags tags--sm"><li class="tag">Hackathon</li><li class="tag">Sostenibilidad</li><li class="tag">Trabajo en equipo</li></ul>
+              <div class="project__links">
+                <a class="btn btn--sm btn--ghost" href="assets/docs/CV-Marcos-Lopez.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-file"/></svg>Ver en CV</a>
+              </div>
+            </div>
+          </article>
+          <article class="card project">
+            <img class="project__img" src="assets/img/proyectos/manglevision.jpg" alt="" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Proyecto personal</span><time>2026</time></div>
               <h3>MangleVision GYE</h3>
@@ -386,7 +400,7 @@
             </div>
           </article>
           <article class="card project">
-            <img class="project__img" src="assets/img/proyectos/aventura-zombi.svg" alt="" loading="lazy" width="800" height="450">
+            <img class="project__img" src="assets/img/proyectos/aventura-zombi.jpg" alt="" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Trabajo en equipo</span><time>2026</time></div>
               <h3>La Aventura del Zombi</h3>
@@ -425,11 +439,21 @@
                 <p class="timeline__place">AWS Academy · 60 h</p>
               </li>
               <li class="timeline__item">
-                <span class="timeline__date">En curso</span>
-                <!-- TODO: completar con el nombre exacto de la carrera, la universidad y los años -->
-                <h4>Formación universitaria en Ingeniería</h4>
-                <p class="timeline__place">Periodo 2026-2</p>
+                <span class="timeline__date">2025 – Actualidad</span>
+                <h4>Ingeniería en Computación</h4>
+                <p class="timeline__place">Universidad de Especialidades Espíritu Santo (UEES)</p>
                 <p>Periodo 2026-2: Lenguajes de Programación, Organización y Arquitectura de Datos, Bases de Datos y Estructura de Datos.</p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__date">Curso</span>
+                <h4>CS50: Introducción a las Ciencias de la Computación</h4>
+                <p class="timeline__place">Harvard (curso gratuito en línea)</p>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__date">Hasta 2025</span>
+                <h4>Bachillerato Internacional (IB)</h4>
+                <p class="timeline__place">Centro Educativo Naciones Unidas (CENU)</p>
+                <p>Primer Escolta del Pabellón Nacional, cuadro de honor y vicepresidente del consejo estudiantil (2023–2024).</p>
               </li>
             </ol>
           </div>
@@ -457,10 +481,9 @@
             </ol>
           </div>
         </div>
-        <!-- TODO: cuando subas el CV a assets/docs/, agregar los botones Ver CV, Descargar PDF y Versión ATS -->
         <div class="btn-row btn-row--center">
-          <a class="btn btn--primary" href="https://github.com/Marcuscode-pro" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Perfil de GitHub</a>
-          <a class="btn btn--ghost" href="#certificaciones"><svg aria-hidden="true"><use href="#i-file"/></svg>Ver certificados</a>
+          <a class="btn btn--primary" href="assets/docs/CV-Marcos-Lopez.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-file"/></svg>Ver CV</a>
+          <a class="btn btn--ghost" href="assets/docs/CV-Marcos-Lopez.pdf" download><svg aria-hidden="true"><use href="#i-download"/></svg>Descargar PDF</a>
         </div>
       </div>
     </section>
@@ -474,12 +497,16 @@
           <p class="section__lead">¿Tienes una práctica, un proyecto o un hackathon en mente? Escríbeme por cualquiera de estos medios.</p>
         </header>
         <div class="contact">
+          <a class="card contact__card" href="mailto:marcosantoniolopez2007@gmail.com">
+            <span class="contact__icon" aria-hidden="true"><svg><use href="#i-mail"/></svg></span>
+            <span class="contact__label">Correo electrónico</span>
+            <span class="contact__value">marcosantoniolopez2007@gmail.com</span>
+          </a>
           <a class="card contact__card" href="https://github.com/Marcuscode-pro" target="_blank" rel="noopener">
             <span class="contact__icon" aria-hidden="true"><svg><use href="#i-github"/></svg></span>
             <span class="contact__label">GitHub</span>
             <span class="contact__value">@Marcuscode-pro</span>
           </a>
-          <!-- TODO: agregar tarjetas de correo y LinkedIn -->
         </div>
       </div>
     </section>
