@@ -31,6 +31,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- Iconos SVG reutilizables (se usan con <use href="#i-...">) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -107,9 +108,11 @@
 
     <!-- ===== 1. INICIO ===== -->
     <section id="inicio" class="hero section" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span><span class="blob blob--3"></span></div>
       <div class="container">
         <p class="eyebrow">Ingeniería en Computación · UEES</p>
         <h1 id="hero-title" class="hero__title">Marcos Antonio <span class="accent">López López</span></h1>
+        <p class="hero__typed" aria-hidden="true"><span class="typed" data-words="Analizo datos con Python|Creo videojuegos en Unity|Diseño en la nube con AWS|Programo hasta en ensamblador"></span><span class="caret"></span></p>
         <p class="hero__value">Construyo software que convierte datos en decisiones: de dashboards ambientales a videojuegos y sistemas de bajo nivel.</p>
         <p class="hero__sub">10 proyectos publicados en GitHub y formación en AWS Academy en Cloud Architecting y Data Engineering.</p>
         <div class="btn-row">
@@ -123,27 +126,27 @@
     <!-- ===== 2. SOBRE MÍ ===== -->
     <section id="sobre-mi" class="section" aria-labelledby="about-title">
       <div class="container">
-        <header class="section__head">
+        <header class="section__head reveal">
           <p class="section__kicker">01 · Sobre mí</p>
           <h2 id="about-title" class="section__title">Aprender construyendo</h2>
         </header>
-                <div class="about__text">
+                <div class="about__text reveal">
           <p>Soy estudiante de Ingeniería en Computación en la UEES y me gusta llevar cada tema de clase a un proyecto que funcione de verdad. En el periodo 2026-2 publiqué proyectos en Python, C++, C#, Java, PHP, Prolog y ensamblador MIPS, cada uno con su repositorio, capturas y documentación.</p>
           <p>Mi proyecto personal, <strong>MangleVision GYE</strong>, usa datos y mapas interactivos para mostrar el valor de los manglares de Guayaquil frente al aumento del nivel del mar. Hoy me estoy formando en la nube con AWS Academy para llevar este tipo de soluciones a producción.</p>
         </div>
 
         <div class="grid grid--3 pillars">
-          <article class="card pillar">
+          <article class="card pillar reveal">
             <div class="pillar__icon" aria-hidden="true"><svg><use href="#n-code"/></svg></div>
             <h3>Desarrollo</h3>
             <p>Aplicaciones web con Laravel, apps Android con SQLite y videojuegos 2D y 3D en Unity con C#.</p>
           </article>
-          <article class="card pillar">
+          <article class="card pillar reveal">
             <div class="pillar__icon" aria-hidden="true"><svg><use href="#n-grid"/></svg></div>
             <h3>Sistemas</h3>
             <p>Programación de bajo nivel en MIPS, análisis de memoria y comparación de rendimiento entre C++ y Python.</p>
           </article>
-          <article class="card pillar">
+          <article class="card pillar reveal">
             <div class="pillar__icon" aria-hidden="true"><svg><use href="#n-award"/></svg></div>
             <h3>Datos y nube</h3>
             <p>Dashboards con Streamlit, Pandas y Plotly, y arquitectura y pipelines de datos en AWS.</p>
@@ -152,10 +155,10 @@
 
         <!-- Métricas actualizadas manualmente en cada entrega -->
         <dl class="metrics">
-          <div class="metric"><dt>Proyectos en GitHub</dt><dd>10</dd></div>
-                    <div class="metric"><dt>Insignias AWS</dt><dd>2</dd></div>
-          <div class="metric"><dt>Horas de formación AWS</dt><dd>100</dd></div>
-          <div class="metric"><dt>Hackathones</dt><dd>1</dd></div>
+          <div class="metric reveal"><dt>Proyectos en GitHub</dt><dd data-count="10">10</dd></div>
+          <div class="metric reveal"><dt>Insignias AWS</dt><dd data-count="2">2</dd></div>
+          <div class="metric reveal"><dt>Horas de formación AWS</dt><dd data-count="100">100</dd></div>
+          <div class="metric reveal"><dt>Hackathones</dt><dd data-count="1">1</dd></div>
         </dl>
       </div>
     </section>
@@ -163,15 +166,15 @@
     <!-- ===== 3. HABILIDADES ===== -->
     <section id="habilidades" class="section section--alt" aria-labelledby="skills-title">
       <div class="container">
-        <header class="section__head">
+        <header class="section__head reveal">
           <p class="section__kicker">02 · Habilidades</p>
           <h2 id="skills-title" class="section__title">Tecnologías que uso</h2>
         </header>
         <!-- Para marcar una tecnología como principal, añade la clase "tag--main" -->
-        <p class="legend"><span class="legend__item"><span class="tag tag--main">Principal</span> uso frecuente</span><span class="legend__sep" aria-hidden="true"></span><span class="legend__item"><span class="tag">Otra</span> usada en proyectos</span></p>
+        <p class="legend reveal"><span class="legend__item"><span class="tag tag--main">Principal</span> uso frecuente</span><span class="legend__sep" aria-hidden="true"></span><span class="legend__item"><span class="tag">Otra</span> usada en proyectos</span></p>
 
         <div class="grid grid--3">
-          <article class="card skill">
+          <article class="card skill reveal">
             <h3>Desarrollo</h3>
             <ul class="tags">
               <li class="tag tag--main">C#</li><li class="tag tag--main">Unity</li><li class="tag tag--main">Python</li>
@@ -180,7 +183,7 @@
             </ul>
             <p class="skill__foot"><strong>Aplicado en:</strong> La Aventura del Zombi, Juego 3D, Proyecto Laravel, Clase Android.</p>
           </article>
-          <article class="card skill">
+          <article class="card skill reveal">
             <h3>Datos y nube</h3>
             <ul class="tags">
               <li class="tag tag--main">Python</li><li class="tag tag--main">Pandas</li><li class="tag tag--main">Streamlit</li>
@@ -189,7 +192,7 @@
             </ul>
             <p class="skill__foot"><strong>Aplicado en:</strong> MangleVision GYE, Clase Android, AWS Academy.</p>
           </article>
-          <article class="card skill">
+          <article class="card skill reveal">
             <h3>Sistemas y herramientas</h3>
             <ul class="tags">
               <li class="tag tag--main">Git</li><li class="tag tag--main">GitHub</li>
@@ -205,13 +208,13 @@
     <!-- ===== 4. PROYECTOS ===== -->
     <section id="proyectos" class="section" aria-labelledby="projects-title">
       <div class="container">
-        <header class="section__head">
+        <header class="section__head reveal">
           <p class="section__kicker">03 · Proyectos</p>
           <h2 id="projects-title" class="section__title">Lo que he construido</h2>
         </header>
 
         <!-- Filtros: el data-filter debe coincidir con las palabras de data-category de cada tarjeta -->
-        <div class="filters" role="group" aria-label="Filtrar proyectos">
+        <div class="filters reveal" role="group" aria-label="Filtrar proyectos">
           <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
           <button class="filter" type="button" data-filter="destacado" aria-pressed="false">Destacados</button>
           <button class="filter" type="button" data-filter="datos" aria-pressed="false">Datos</button>
@@ -224,7 +227,7 @@
         <div class="grid grid--3 projects">
           <!-- Vistas previas tomadas de docs/screenshots/main.png de cada repositorio -->
 
-          <article class="card project" data-category="datos destacado">
+          <article class="card project reveal" data-category="datos destacado">
             <img class="project__img" src="assets/img/proyectos/manglevision.jpg" alt="Vista previa de MangleVision GYE" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Datos</span><time>2026-2</time></div>
@@ -239,7 +242,7 @@
             </div>
           </article>
 
-          <article class="card project" data-category="juegos destacado">
+          <article class="card project reveal" data-category="juegos destacado">
             <img class="project__img" src="assets/img/proyectos/aventura-zombi.jpg" alt="Vista previa de La Aventura del Zombi" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Videojuegos</span><time>2026-2</time></div>
@@ -253,7 +256,7 @@
             </div>
           </article>
 
-          <article class="card project" data-category="sistemas destacado">
+          <article class="card project reveal" data-category="sistemas destacado">
             <img class="project__img" src="assets/img/proyectos/mips.jpg" alt="Vista previa del proyecto en MIPS" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Sistemas</span><time>2026-2</time></div>
@@ -267,7 +270,7 @@
             </div>
           </article>
 
-          <article class="card project" data-category="juegos">
+          <article class="card project reveal" data-category="juegos">
             <!-- La captura se sirve desde Git LFS del repositorio; si no carga se usa la imagen local -->
             <img class="project__img" src="https://github.com/Marcuscode-pro/PROYECTO-3D/raw/HEAD/docs/screenshots/main.png" onerror="this.onerror=null;this.src='assets/img/proyectos/proyecto-3d.svg'" alt="Vista previa del juego 3D" loading="lazy" width="800" height="450">
             <div class="project__body">
@@ -282,7 +285,7 @@
             </div>
           </article>
 
-          <article class="card project" data-category="web">
+          <article class="card project reveal" data-category="web">
             <img class="project__img" src="assets/img/proyectos/laravel.jpg" alt="Vista previa del proyecto Laravel" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Web</span><time>2026-2</time></div>
@@ -296,7 +299,7 @@
             </div>
           </article>
 
-          <article class="card project" data-category="web">
+          <article class="card project reveal" data-category="web">
             <img class="project__img" src="assets/img/proyectos/android.jpg" alt="Vista previa de la app Android" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Móvil</span><time>2026-2</time></div>
@@ -315,11 +318,11 @@
         <div class="subjects">
           <h3 class="subjects__title">Portafolio académico por materia</h3>
           <div class="grid grid--3">
-            <a class="card subject" href="2026-2%20-%20Lenguajes%20de%20Programaci%C3%B3n/"><span class="badge">2026-2</span><strong>Lenguajes de Programación</strong><span>8 proyectos</span></a>
-            <a class="card subject" href="2026-2%20-%20Organizaci%C3%B3n%20y%20Arquitectura%20de%20Datos/"><span class="badge">2026-2</span><strong>Organización y Arquitectura de Datos</strong><span>1 proyecto</span></a>
-            <a class="card subject" href="Proyectos%20Personales/"><span class="badge">Personal</span><strong>Proyectos personales</strong><span>1 proyecto</span></a>
-            <a class="card subject" href="2026-2%20-%20Bases%20de%20Datos/"><span class="badge">2026-2</span><strong>Bases de Datos</strong><span>En preparación</span></a>
-            <a class="card subject" href="2026-2%20-%20Estructura%20de%20Datos/"><span class="badge">2026-2</span><strong>Estructura de Datos</strong><span>En preparación</span></a>
+            <a class="card subject reveal" href="2026-2%20-%20Lenguajes%20de%20Programaci%C3%B3n/"><span class="badge">2026-2</span><strong>Lenguajes de Programación</strong><span>8 proyectos</span></a>
+            <a class="card subject reveal" href="2026-2%20-%20Organizaci%C3%B3n%20y%20Arquitectura%20de%20Datos/"><span class="badge">2026-2</span><strong>Organización y Arquitectura de Datos</strong><span>1 proyecto</span></a>
+            <a class="card subject reveal" href="Proyectos%20Personales/"><span class="badge">Personal</span><strong>Proyectos personales</strong><span>1 proyecto</span></a>
+            <a class="card subject reveal" href="2026-2%20-%20Bases%20de%20Datos/"><span class="badge">2026-2</span><strong>Bases de Datos</strong><span>En preparación</span></a>
+            <a class="card subject reveal" href="2026-2%20-%20Estructura%20de%20Datos/"><span class="badge">2026-2</span><strong>Estructura de Datos</strong><span>En preparación</span></a>
           </div>
         </div>
 
@@ -330,12 +333,12 @@
     <!-- ===== 5. CERTIFICACIONES ===== -->
     <section id="certificaciones" class="section section--alt" aria-labelledby="certs-title">
       <div class="container">
-        <header class="section__head">
+        <header class="section__head reveal">
           <p class="section__kicker">04 · Certificaciones</p>
           <h2 id="certs-title" class="section__title">Formación certificada</h2>
         </header>
         <div class="grid grid--2">
-          <article class="card cert">
+          <article class="card cert reveal">
             <img class="cert__img" src="assets/certificados/aws-cloud-architecting.jpg" alt="Certificado AWS Academy Graduate Cloud Architecting" loading="lazy" width="880" height="680">
             <div class="cert__body">
               <div class="project__meta"><span class="badge">AWS Academy</span><time datetime="2026-12-01">1 dic 2026</time></div>
@@ -348,7 +351,7 @@
               </div>
             </div>
           </article>
-          <article class="card cert">
+          <article class="card cert reveal">
             <img class="cert__img" src="assets/certificados/aws-data-engineering.jpg" alt="Certificado AWS Academy Graduate Data Engineering" loading="lazy" width="880" height="680">
             <div class="cert__body">
               <div class="project__meta"><span class="badge">AWS Academy</span><time datetime="2026-12-11">11 dic 2026</time></div>
@@ -368,12 +371,12 @@
     <!-- ===== 6. LOGROS / EXPERIENCIA DESTACADA ===== -->
     <section id="logros" class="section" aria-labelledby="awards-title">
       <div class="container">
-        <header class="section__head">
+        <header class="section__head reveal">
           <p class="section__kicker">05 · Logros</p>
           <h2 id="awards-title" class="section__title">Experiencia destacada</h2>
         </header>
         <div class="grid grid--3">
-          <article class="card project">
+          <article class="card project reveal">
             <img class="project__img" src="assets/img/proyectos/space-hack.svg" alt="" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Hackathon</span><time>2026</time></div>
@@ -386,7 +389,7 @@
               </div>
             </div>
           </article>
-          <article class="card project">
+          <article class="card project reveal">
             <img class="project__img" src="assets/img/proyectos/manglevision.jpg" alt="" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Proyecto personal</span><time>2026</time></div>
@@ -399,7 +402,7 @@
               </div>
             </div>
           </article>
-          <article class="card project">
+          <article class="card project reveal">
             <img class="project__img" src="assets/img/proyectos/aventura-zombi.jpg" alt="" loading="lazy" width="800" height="450">
             <div class="project__body">
               <div class="project__meta"><span class="badge">Trabajo en equipo</span><time>2026</time></div>
@@ -420,7 +423,7 @@
     <!-- ===== 7. CURRÍCULUM ===== -->
     <section id="curriculum" class="section section--alt" aria-labelledby="cv-title">
       <div class="container">
-        <header class="section__head">
+        <header class="section__head reveal">
           <p class="section__kicker">06 · Currículum</p>
           <h2 id="cv-title" class="section__title">Trayectoria</h2>
         </header>
@@ -428,28 +431,28 @@
           <div>
             <h3 class="resume__col">Formación</h3>
             <ol class="timeline">
-              <li class="timeline__item">
+              <li class="timeline__item reveal">
                 <span class="timeline__date">Dic 2026</span>
                 <h4>AWS Academy Graduate – Data Engineering</h4>
                 <p class="timeline__place">AWS Academy · 40 h</p>
               </li>
-              <li class="timeline__item">
+              <li class="timeline__item reveal">
                 <span class="timeline__date">Dic 2026</span>
                 <h4>AWS Academy Graduate – Cloud Architecting</h4>
                 <p class="timeline__place">AWS Academy · 60 h</p>
               </li>
-              <li class="timeline__item">
+              <li class="timeline__item reveal">
                 <span class="timeline__date">2025 – Actualidad</span>
                 <h4>Ingeniería en Computación</h4>
                 <p class="timeline__place">Universidad de Especialidades Espíritu Santo (UEES)</p>
                 <p>Periodo 2026-2: Lenguajes de Programación, Organización y Arquitectura de Datos, Bases de Datos y Estructura de Datos.</p>
               </li>
-              <li class="timeline__item">
+              <li class="timeline__item reveal">
                 <span class="timeline__date">Curso</span>
                 <h4>CS50: Introducción a las Ciencias de la Computación</h4>
                 <p class="timeline__place">Harvard (curso gratuito en línea)</p>
               </li>
-              <li class="timeline__item">
+              <li class="timeline__item reveal">
                 <span class="timeline__date">Hasta 2025</span>
                 <h4>Bachillerato Internacional (IB)</h4>
                 <p class="timeline__place">Centro Educativo Naciones Unidas (CENU)</p>
@@ -460,19 +463,19 @@
           <div>
             <h3 class="resume__col">Experiencia práctica</h3>
             <ol class="timeline">
-              <li class="timeline__item">
+              <li class="timeline__item reveal">
                 <span class="timeline__date">2026</span>
                 <h4>Desarrollador · MangleVision GYE</h4>
                 <p class="timeline__place">Proyecto personal</p>
                 <p>Dashboard de datos con Streamlit, Folium y Plotly para simular riesgo costero en Guayaquil.</p>
               </li>
-              <li class="timeline__item">
+              <li class="timeline__item reveal">
                 <span class="timeline__date">2026-2</span>
                 <h4>Desarrollador de videojuegos · Unity</h4>
                 <p class="timeline__place">Proyecto en equipo y prácticas de clase</p>
                 <p>Juego 2D en equipo con guardado JSON y eventos, y un juego 3D con física y colisiones.</p>
               </li>
-              <li class="timeline__item">
+              <li class="timeline__item reveal">
                 <span class="timeline__date">2026-2</span>
                 <h4>Desarrollo web, móvil y bajo nivel</h4>
                 <p class="timeline__place">Proyectos académicos</p>
@@ -491,18 +494,18 @@
     <!-- ===== 8. CONTACTO ===== -->
     <section id="contacto" class="section" aria-labelledby="contact-title">
       <div class="container">
-        <header class="section__head">
+        <header class="section__head reveal">
           <p class="section__kicker">07 · Contacto</p>
           <h2 id="contact-title" class="section__title">Hablemos</h2>
           <p class="section__lead">¿Tienes una práctica, un proyecto o un hackathon en mente? Escríbeme por cualquiera de estos medios.</p>
         </header>
         <div class="contact">
-          <a class="card contact__card" href="mailto:marcosantoniolopez2007@gmail.com">
+          <a class="card contact__card reveal" href="mailto:marcosantoniolopez2007@gmail.com">
             <span class="contact__icon" aria-hidden="true"><svg><use href="#i-mail"/></svg></span>
             <span class="contact__label">Correo electrónico</span>
             <span class="contact__value">marcosantoniolopez2007@gmail.com</span>
           </a>
-          <a class="card contact__card" href="https://github.com/Marcuscode-pro" target="_blank" rel="noopener">
+          <a class="card contact__card reveal" href="https://github.com/Marcuscode-pro" target="_blank" rel="noopener">
             <span class="contact__icon" aria-hidden="true"><svg><use href="#i-github"/></svg></span>
             <span class="contact__label">GitHub</span>
             <span class="contact__value">@Marcuscode-pro</span>
