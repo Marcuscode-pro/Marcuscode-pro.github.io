@@ -1,6 +1,6 @@
 # Proyectos Personales
 
-[← Volver al portafolio](../README.md)
+[← Volver al portafolio](../)
 
 | # | Proyecto | Descripción | Tecnologías | Repositorio |
 |---|---|---|---|---|

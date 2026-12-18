@@ -1,6 +1,6 @@
 # 2026-2 - Estructura de Datos
 
-[← Volver al portafolio](../README.md)
+[← Volver al portafolio](../)
 
 | # | Proyecto | Descripción | Tecnologías | Repositorio |
 |---|---|---|---|---|
